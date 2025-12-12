@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Demo</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: "Poppins", sans-serif;
+  }
+</style>
+
+</head>
+
+<body class="bg-gray-100 p-6 container mx-auto">
+
+  <header class="flex justify-between">
+    <div class="logo">
+      <img src="./assets/img/header/logo.png" alt="">
+    </div>
+    <div class="web flex items-center gap-[12px]">
+      <img src="./assets/img/header/web-icon.png" alt="">
+      <div class="lang">EN</div>
+    </div>
+  </header>
+  <main>
+    <section>
+      <div
+        class="banner flex justify-between pt-[120px] pb-[64px] items-center">
+        <div class="banner-content max-w-[688px] relative">
+          <div class="banner-bg-img">
+            <img class="absolute top-0 left-0"
+              src="./assets/img/banner/banner-bg.png" alt="">
+          </div>
+          <h1 class="text-[#191A30] text-[72px] font-bold">
+            Get 20% Bonus
+            <div class="font-medium">Up to $1000</div>
+          </h1>
+          <div class="text-[18px] font-medium text-[#313131] mb-[64px]">
+            Kickstart your trading journey with a powerful 20% boost to your
+            initial deposit — trade bigger, smarter, and better from day
+            one.
+          </div>
+          <div>
+            <!-- Button -->
+            <button type="submit"
+              class="bg-green-600 hover:bg-green-700 text-white font-semibold py-[12px] px-[23px] rounded-full transition">
+              Claim 20% Bonus
+            </button>
+            <div class="text-[#90BDF8] font-bold text-[18px] mt-[12px]">Terms &
+              Conditions</div>
+          </div>
+        </div>
+        <div
+          class="w-full max-w-md bg-[#f2f2f2] rounded-xl shadow p-8">
+
+          <!-- Heading -->
+          <h1 class="text-2xl font-bold text-gray-800 mb-8 text-center">
+            Book Your Free Consultation Today
+          </h1>
+
+          <form class="space-y-5">
+
+            <input type="text" placeholder="Full Name"
+              class="w-full bg-white border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+
+            <input type="email" placeholder="Email"
+              class="w-full bg-white border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+
+            <input type="text" placeholder="City"
+              class="w-full bg-white border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+
+            <input type="text" placeholder="Pin"
+              class="w-full bg-white border border-gray-300 p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+
+            <button type="submit"
+              class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 rounded-full transition">
+              Register Now!
+            </button>
+
+          </form>
+        </div>
+      </div>
+      <div class="awards flex justify-between items-center">
+        <div class="awar-img">
+          <img src="./assets/img/awards/award2.png" alt="">
+        </div>
+        <div class="awar-img">
+          <img src="./assets/img/awards/award3.png" alt="">
+        </div>
+        <div class="awar-img">
+          <img src="./assets/img/awards/award.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="py-[90px]">
+      <h2 class="text-[#313131] text-[2.625rem] text-center font-bold">Start Your Journey in 3 Simple Steps</h2>
+      <div class="services flex justify-between items-center">
+        <div class="w-full max-w-3xl mx-auto py-10 space-y-16 max-w-[382px]">
+          <div class="flex items-center gap-6">
+            <span class="text-[56px] font-bold text-[#D5D2ED]/60 leading-none">
+              01
+            </span>
+            <h3 class="text-text-[28px]  font-semibold text-[#191A30]">
+              Sign Up
+            </h3>
+          </div>
+
+          <div class="flex items-center gap-6">
+            <span class="text-[56px] font-bold text-[#D5D2ED]/60 leading-none">
+              02
+            </span>
+            <h3 class="text-[28px]  font-semibold text-[#191A30]">
+              Add Funds
+            </h3>
+          </div>
+
+          <div class="flex items-center gap-6">
+            <span class="text-[56px] font-bold text-[#D5D2ED]/60 leading-none">
+              03
+            </span>
+            <h3 class="text-[28px] font-semibold text-[#191A30]">
+              Receive Bonus
+            </h3>
+          </div>
+        </div>
+
+        <div class="mob">
+          <img class="max-h-[765px]" src="./assets/img/services/mob-img.png" alt="">
+        </div>
+
+        <div>
+          <h2 class="text-[21px] font-bold text-[#313131] mb-12">
+            Payment Partners
+          </h2>
+
+          <!-- Grid Layout for Logos -->
+          <div
+            class="grid grid-cols-2 md:grid-cols-2 gap-12 place-items-center">
+
+            <div class="flex items-center justify-center">
+              <img src="/assets/img/services/logo1.png" alt="GPay"
+                class="h-12 object-contain">
+            </div>
+
+            <div class="flex items-center justify-center">
+              <img src="/assets/img/services/logo2.png" alt="Apple Pay"
+                class="h-12 object-contain">
+            </div>
+
+            <div class="flex items-center justify-center">
+              <img src="/assets/img/services/mada.png" alt="Mada"
+                class="h-12 object-contain">
+            </div>
+
+            <div class="flex items-center justify-center">
+              <img src="/assets/img/services/maestro.png" alt="Sticpay"
+                class="h-12 object-contain">
+            </div>
+
+            <div class="flex items-center justify-center">
+              <img src="/assets/img/services/mastercard.png" alt="Mastercard"
+                class="h-12 object-contain">
+            </div>
+
+            <div class="flex items-center justify-center">
+              <img src="/assets/img/services/maestro.png" alt="Maestro"
+                class="h-12 object-contain">
+            </div>
+
+            <div class="flex items-center justify-center">
+              <img src="/assets/img/services/banktransfer.png"
+                alt="Bank Transfer" class="h-12 object-contain">
+            </div>
+
+            <div class="flex items-center justify-center">
+              <img src="/assets/img/services/visa-logo.png" alt="Visa"
+                class="h-12 object-contain">
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+
+</body>
+
+</html>
